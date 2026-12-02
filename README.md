@@ -120,7 +120,7 @@ errors are not comparable with the table above:
 | Linear regression without temperature | 263 | 4.45 |
 | Linear regression with temperature (heating degrees) | 244 | 4.21 |
 
-Uncertainty estimates (bootstrap over days) are still to be added.
+**Uncertainty.** A paired bootstrap over the 348 validation days (10'000 resamples, days as the resampling unit because errors within a day are correlated) gives a 95 % interval of [10.7, 27.8] MW for the gain from heating degrees (19.2 MW), with a standard error of about 4.4 MW. None of the resamples gives a gain of zero or less, so the improvement is robust; its size is less certain than its sign (about 4 % to 11 %). See `notebooks/05_linear_temperature.ipynb`.
 
 **Baselines.** The one-week baseline is around 5 % on ordinary days; its largest errors occur on public holidays and one week after them. It is the reference that every model must beat (see design decisions and `notebooks/02_baseline.ipynb`).
 
